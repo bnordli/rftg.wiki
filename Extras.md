@@ -1,5 +1,3 @@
-# Extras
-
 ## Patch server
 
 If you want to play online using the new message system, or playing the drafting variant (introduced in 0.8.1n), you need to build and install your own server. This can only be done on Unix-like systems with access to mysql. You can include the server in the build by running './configure --enable-server'.
