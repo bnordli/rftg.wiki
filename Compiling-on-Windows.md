@@ -1,5 +1,3 @@
-# Compiling on Windows
-
 ## Setup
 
 1. Clone the git repository to a folder on your computer.
