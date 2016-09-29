@@ -1,5 +1,3 @@
-# Downloads
-
 1. [Recent downloads](#recent)
 1. [Instructions](#instructions)
 1. [Historical downloads](#historical)
