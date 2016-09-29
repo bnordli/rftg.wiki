@@ -33,7 +33,7 @@ It's time for another release of the patch. This release fixes the annoying Gala
 
 ### Old update, August 2014
 
-With the release of the official 0.9.4 version, the patch code has been integrated into Keldon's program, so there is no need to download any old versions of this patch anymore. The [[old download links|Download]] exists mostly for historical reasons.
+With the release of the official 0.9.4 version, the patch code has been integrated into Keldon's program, so there is no need to download any old versions of this patch anymore. The [[old download links|Downloads#historical]] exists mostly for historical reasons.
 
 Thanks to everyone who downloaded and tried the patch!
 
