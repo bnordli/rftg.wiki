@@ -6,6 +6,7 @@
 
 1. [[Downloads]]
 1. [[Compiling on Windows]]
+1. [[Extras]]
 1. [[Credits]]
 
 ## Patch information
