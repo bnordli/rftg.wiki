@@ -1,5 +1,3 @@
-# Credits
-
 The original [Race for the Galaxy AI](http://keldon.net/rftg/) program is made by Keldon Jones.
 
 Race for the Galaxy is designed by [Tom Lehmann](https://boardgamegeek.com/boardgamedesigner/150/thomas-lehmann).
