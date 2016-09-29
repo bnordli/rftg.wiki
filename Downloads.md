@@ -1,14 +1,14 @@
-1. [Recent downloads](#recent)
+1. [Recent downloads](#recent-downloads)
 1. [Instructions](#instructions)
-1. [Historical downloads](#historical)
+1. [Historical downloads](#historical-downloads)
 
-## Recent downloads <a name="recent"></a>
+## Recent downloads
 | Version | Source code | Windows binary | Patch file from official and previous version | Changes from official and previous version | Released |
 | --- | --- | --- | --- | --- | --- |
 | 0.9.4q | [rftg-0.9.4q-source.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4q-source.zip) | [rftg-0.9.4q.zip] (https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4q.zip) | [rftg-0.9.4q-patch.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4q-patch.zip) <br> [rftg-0.9.4pq-patch.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4pq-patch.zip) | [rftg-0.9.4q-changelog.txt](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4q-changelog.txt) <br>  [rftg-0.9.4pq-changelog.txt](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4pq-changelog.txt) | December 30, 2015, updated December 31, 2015 <br> **This is the recommended version.** |
 | 0.9.4p | [rftg-0.9.4p-source.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4p-source.zip) | [rftg-0.9.4p.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4p.zip) | [rftg-0.9.4p-patch.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4p-patch.zip) | [rftg-0.9.4p-changelog.txt](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4p-changelog.txt) | August 25, 2015 |
 
-## Instructions <a name="instructions"></a>
+## Instructions
 
 ### Source code
 1. If you haven't already, download (and make sure you can build) the [original 0.9.4 source code](http://keldon.net/rftg/rftg-0.9.4.tar.bz2).
@@ -34,7 +34,7 @@
 1. If the zip contains additional files (like new icons), manually copy the new files to your installation folder.
 1. Build and install as usual (make && make install).
 
-## Historical downloads <a name="historical"></a>
+## Historical downloads
 With the release of the official 0.9.4 version, the patch code has been integrated into Keldon's program, so there is no need to download any old versions of this patch anymore. The links below exists mostly for historical reasons.
 
 | Version | Source code | Windows binary | Mac application | Patch file from official and previous version | Changes from official and previous version | Released |
