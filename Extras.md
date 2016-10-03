@@ -6,5 +6,5 @@ If you want to play online using the new message system, or playing the drafting
 
 ## XSLT style sheets
 
-* [This](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-html.xsl) is a sample XSLT style sheet which transforms an exported [XML](https://dl.dropboxusercontent.com/u/7379896/rftg/pbf13.xml) game to [HTML](https://dl.dropboxusercontent.com/u/7379896/rftg/pbf13a.xml) (with card images).
-* And [this](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-bgg.xsl) is a sample XSLT style sheet which transforms games to [BGG format](https://dl.dropboxusercontent.com/u/7379896/rftg/pbf13b.xml).
+* [This](../blob/master/xslt/rftg-html.xsl) is a sample XSLT style sheet which transforms an exported [XML](https://dl.dropboxusercontent.com/u/7379896/rftg/pbf13.xml) game to [HTML](https://dl.dropboxusercontent.com/u/7379896/rftg/pbf13a.xml) (with card images).
+* And [this](../blob/master/xslt/rftg-bgg.xsl) is a sample XSLT style sheet which transforms games to [BGG format](https://dl.dropboxusercontent.com/u/7379896/rftg/pbf13b.xml).
