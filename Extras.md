@@ -2,7 +2,7 @@
 
 If you want to play online using the new message system, or playing the drafting variant (introduced in 0.8.1n), you need to build and install your own server. This can only be done on Unix-like systems with access to mysql. You can include the server in the build by running './configure --enable-server'.
 
-[This](../blob/master/sql/server-schema.sql) is a list of sample SQL statements needed in order to setup the database.
+[This](../blob/patch/sql/server-schema.sql) is a list of sample SQL statements needed in order to setup the database.
 
 ## XSLT style sheets
 
