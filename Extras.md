@@ -1,8 +1,8 @@
-## Patch server
+## Server
 
-If you want to play online using the new message system, or playing the drafting variant (introduced in 0.8.1n), you need to build and install your own server. This can only be done on Unix-like systems with access to mysql. You can include the server in the build by running './configure --enable-server'.
+You might want to build and run your own server. This is required if you want to play the multiplayer drafting variant (introduced in 0.8.1n). The server can only be compiled on Unix-like systems with access to mysql. You can include the server in the build by running `./configure --enable-server`.
 
-[This](../blob/patch/sql/server-schema.sql) is a list of sample SQL statements needed in order to setup the database.
+[This](../blob/patch/sql/server-schema.sql) is a list of SQL statements needed in order to setup the database.
 
 ## XSLT style sheets
 
