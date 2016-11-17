@@ -5,6 +5,7 @@
 <a href="http://dl.dropboxusercontent.com/u/7379896/rftg/screenshot3.jpg"><img src="http://dl.dropboxusercontent.com/u/7379896/rftg/screenshot3_t.jpg"></a>
 
 1. [[Downloads]]
+1. [[Compiling on Linux]]
 1. [[Compiling on Windows]]
 1. [[Extras]]
 1. [[Credits]]
