@@ -12,7 +12,7 @@
 
 From here you can download the update to Keldon Jones' magnificent [Race for the Galaxy AI](http://keldon.net/rftg/).
 
-The 0.9.5 version was made in collaboration with Jean-René Reinhard and implements the *Xeno Invasion* expansion.
+The 0.9.5 version was made in collaboration with Jean-René Reinhard and implements the cards from the *Xeno Invasion* expansion.
 
 Previously this program was known as the patch, and it fixed many annoyances with the original interface, implemented quite a few commonly requested features from the Race for the Galaxy AI [BGG thread](http://boardgamegeek.com/thread/438698/race-for-the-galaxy-ai), and fixed a couple of bugs.
 
