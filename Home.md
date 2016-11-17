@@ -1,7 +1,7 @@
 # Race for the Galaxy AI
 
-1. [[News]] (last update September 2016)
-1. [[Downloads]] (last version 0.9.4q)
+1. [[News]] (latest update September 2016)
+1. [[Downloads]] (latest version 0.9.4q)
 1. [[Compiling on Linux]]
 1. [[Compiling on Windows]]
 1. [[Screenshots]]
