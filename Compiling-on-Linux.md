@@ -14,3 +14,6 @@
 1. Navigate to the `src` folder.
 1. Build: `make clean && make`.
 1. Optionally install the program: `make install`.
+
+## Running the server
+[This](../blob/patch/sql/server-schema.sql) is a list of SQL statements needed in order to setup the database.
