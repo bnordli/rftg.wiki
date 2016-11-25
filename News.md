@@ -1,3 +1,11 @@
+## November 2016
+
+Version [[0.9.5|Downloads#095-downloads]] has been released!
+
+It includes the cards from *Xeno Invasion* (no invasion game), the possibility to play *Rebel vs Imperium* without *The Gathering Storm*, several new campaigns and some other fixes.
+
+Thanks to [Marsux](https://github.com/Marsux) for implementing *Xeno Invasion*, and bgg user [entranced](https://boardgamegeek.com/user/entranced) for providing the campaigns.
+
 ## September 2016
 
 The information for the patch has been moved to the [[wiki page|Home]] on GitHub. The [old page](http://dl.dropboxusercontent.com/u/7379896/rftg/index.html) will soon be retired.
