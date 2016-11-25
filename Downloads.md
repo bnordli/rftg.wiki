@@ -6,7 +6,7 @@
 
 | Version | Source code | Windows installer | Changelog | Released |
 | --- | --- | --- | --- | --- |
-| [0.9.5](../tree/0.9.5) | [0.9.5.zip](../archive/0.9.5.zip) | [rftg_0.9.5.msi] (https://dl.dropboxusercontent.com/u/7379896/rftg/rftg_0.9.5.msi) | [0.9.5-changelog](../blob/master/changelog.md#095) | November 25, 2016 <br /> **This is the recommended version.**  |
+| [0.9.5](../tree/0.9.5) | [0.9.5.zip](../archive/0.9.5.zip) | [rftg_0.9.5.msi] (https://dl.dropboxusercontent.com/u/7379896/rftg/rftg_0.9.5.msi) | [0.9.5-changelog](../blob/master/changelog.md#version-095) | November 25, 2016 <br /> **This is the recommended version.**  |
 
 ### Instructions
 
