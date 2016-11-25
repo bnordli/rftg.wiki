@@ -6,6 +6,8 @@ It includes the cards from *Xeno Invasion* (no invasion game), the possibility t
 
 Thanks to [Marsux](https://github.com/Marsux) for implementing *Xeno Invasion*, and bgg user [entranced](https://boardgamegeek.com/user/entranced) for providing the campaigns.
 
+To play the new expansion modes online, a new server `rftg.plingri.net` has been set up.
+
 ## September 2016
 
 The information for the patch has been moved to the [[wiki page|Home]] on GitHub. The [old page](http://dl.dropboxusercontent.com/u/7379896/rftg/index.html) will soon be retired.
