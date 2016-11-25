@@ -3,11 +3,10 @@
 1. [0.8.x downloads](#08x-downloads)
 
 ## 0.9.5 downloads
-(Coming soon)
 
 | Version | Source code | Windows installer | Changelog | Released |
 | --- | --- | --- | --- | --- |
-| [0.9.5](../tree/0.9.5) | [0.9.5.zip](../archive/0.9.5.zip) | [rftg_0.9.5.msi] (https://dl.dropboxusercontent.com/u/7379896/rftg/rftg_0.9.5.msi) | [0.9.5-changelog](../blob/patch/changelog.md#095) | (Coming soon) |
+| [0.9.5](../tree/0.9.5) | [0.9.5.zip](../archive/0.9.5.zip) | [rftg_0.9.5.msi] (https://dl.dropboxusercontent.com/u/7379896/rftg/rftg_0.9.5.msi) | [0.9.5-changelog](../blob/master/changelog.md#095) | November 25, 2016 **This is the recommended version.**  |
 
 ### Instructions
 
@@ -21,8 +20,8 @@ See [[Compiling on Linux]].
 ## 0.9.4 downloads
 | Version | Source code | Windows binary | Changelog | Released |
 | --- | --- | --- | --- | --- |
-| [0.9.4q](../tree/0.9.4q) | [0.9.4q.zip](../archive/0.9.4q.zip) | [rftg-0.9.4q.zip] (https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4q.zip) | [0.9.4q-changelog](../blob/patch/changelog.md#094q) | December 30, 2015, updated December 31, 2015 <br> **This is the recommended version.**  |
-| [0.9.4p](../tree/0.9.4p) | [0.9.4p.zip](../archive/0.9.4p.zip) | [rftg-0.9.4p.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4p.zip) | [0.9.4p-changelog](../blob/patch/changelog.md#094p) | August 25, 2015 |
+| [0.9.4q](../tree/0.9.4q) | [0.9.4q.zip](../archive/0.9.4q.zip) | [rftg-0.9.4q.zip] (https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4q.zip) | [0.9.4q-changelog](../blob/master/changelog.md#094q) | December 30, 2015, updated December 31, 2015 |
+| [0.9.4p](../tree/0.9.4p) | [0.9.4p.zip](../archive/0.9.4p.zip) | [rftg-0.9.4p.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4p.zip) | [0.9.4p-changelog](../blob/master/changelog.md#094p) | August 25, 2015 |
 
 ### Instructions
 
@@ -39,12 +38,12 @@ With the release of the official 0.9.4 version, the patch code has been integrat
 
 | Version | Source code | Windows binary | Mac application | Changelog | Released |
 | --- | --- | --- | --- | --- | --- |
-| [0.8.1n](../tree/0.8.1n) | [0.8.1n.zip](../archive/0.8.1n.zip) | [rftg-0.8.1n.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.8.1n.zip) | [RFTG-0.8.1n.zip](https://dl.dropboxusercontent.com/u/24412135/RFTG-0.8.1n.zip) | [0.8.1n-changelog](../blob/patch/changelog.md#081n) | February 12, 2012, updated February 22, 2012 <br> **Slightly buggy. Do not use this for online play.** |
-| [0.8.1m](../tree/0.8.1m) | [0.8.1m.zip](../archive/0.8.1m.zip) | [rftg-0.8.1m.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.8.1m.zip) | [RFTG-0.8.1m.zip](https://dl.dropboxusercontent.com/u/24412135/RFTG-0.8.1m.zip) | [0.8.1m-changelog](../blob/patch/changelog.md#081m) | November 4, 2011 |
-| [0.8.1l](../tree/0.8.1l) | [0.8.1l.zip](../archive/0.8.1l.zip) | [rftg-0.8.1l.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.8.1l.zip) | [RFTG-0.8.1l.zip](https://dl.dropboxusercontent.com/u/24412135/RFTG-0.8.1l.zip) | [0.8.1l-changelog](../blob/patch/changelog.md#081l) | September 7, 2011 |
-| [0.8.1k](../tree/0.8.1k) | [0.8.1k.zip](../archive/0.8.1k.zip) | [rftg-0.8.1k.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.8.1k.zip) | [RFTG-0.8.1k.zip](https://dl.dropboxusercontent.com/u/24412135/RFTG-0.8.1k.zip) | [0.8.1k-changelog](../blob/patch/changelog.md#081k) | June 27, 2011 |
-| [0.8.1j](../tree/0.8.1j) | [0.8.1j.zip](../archive/0.8.1j.zip) | [rftg-0.8.1j.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.8.1j.zip) | [RFTG.zip](https://dl.dropboxusercontent.com/u/24412135/RFTG.zip) | [0.8.1j-changelog](../blob/patch/changelog.md#081j) | June 3, 2011 |
-| [0.8.1i](../tree/0.8.1i) | [0.8.1i.zip](../archive/0.8.1i.zip) | [rftg-0.8.1i.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.8.1i.zip) | [RFTG-81i.zip](https://dl.dropboxusercontent.com/u/24412135/RFTG-81i.zip) | [0.8.1i-changelog](../blob/patch/changelog.md#081i) | May 14, 2011 |
+| [0.8.1n](../tree/0.8.1n) | [0.8.1n.zip](../archive/0.8.1n.zip) | [rftg-0.8.1n.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.8.1n.zip) | [RFTG-0.8.1n.zip](https://dl.dropboxusercontent.com/u/24412135/RFTG-0.8.1n.zip) | [0.8.1n-changelog](../blob/master/changelog.md#081n) | February 12, 2012, updated February 22, 2012 <br> **Slightly buggy. Do not use this for online play.** |
+| [0.8.1m](../tree/0.8.1m) | [0.8.1m.zip](../archive/0.8.1m.zip) | [rftg-0.8.1m.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.8.1m.zip) | [RFTG-0.8.1m.zip](https://dl.dropboxusercontent.com/u/24412135/RFTG-0.8.1m.zip) | [0.8.1m-changelog](../blob/master/changelog.md#081m) | November 4, 2011 |
+| [0.8.1l](../tree/0.8.1l) | [0.8.1l.zip](../archive/0.8.1l.zip) | [rftg-0.8.1l.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.8.1l.zip) | [RFTG-0.8.1l.zip](https://dl.dropboxusercontent.com/u/24412135/RFTG-0.8.1l.zip) | [0.8.1l-changelog](../blob/master/changelog.md#081l) | September 7, 2011 |
+| [0.8.1k](../tree/0.8.1k) | [0.8.1k.zip](../archive/0.8.1k.zip) | [rftg-0.8.1k.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.8.1k.zip) | [RFTG-0.8.1k.zip](https://dl.dropboxusercontent.com/u/24412135/RFTG-0.8.1k.zip) | [0.8.1k-changelog](../blob/master/changelog.md#081k) | June 27, 2011 |
+| [0.8.1j](../tree/0.8.1j) | [0.8.1j.zip](../archive/0.8.1j.zip) | [rftg-0.8.1j.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.8.1j.zip) | [RFTG.zip](https://dl.dropboxusercontent.com/u/24412135/RFTG.zip) | [0.8.1j-changelog](../blob/master/changelog.md#081j) | June 3, 2011 |
+| [0.8.1i](../tree/0.8.1i) | [0.8.1i.zip](../archive/0.8.1i.zip) | [rftg-0.8.1i.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.8.1i.zip) | [RFTG-81i.zip](https://dl.dropboxusercontent.com/u/24412135/RFTG-81i.zip) | [0.8.1i-changelog](../blob/master/changelog.md#081i) | May 14, 2011 |
 
 ### Instructions
 
