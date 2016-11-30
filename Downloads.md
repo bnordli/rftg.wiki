@@ -1,12 +1,10 @@
-1. [0.9.5 downloads](#095-downloads)
+1. [Newer downloads](#newer-downloads)
 1. [0.9.4 downloads](#094-downloads)
 1. [0.8.x downloads](#08x-downloads)
 
-## 0.9.5 downloads
+## Newer downloads
 
-| Version | Source code | Windows installer | Changelog | Released |
-| --- | --- | --- | --- | --- |
-| [0.9.5](../tree/0.9.5) | [0.9.5.zip](../archive/0.9.5.zip) | [rftg_0.9.5.msi] (https://dl.dropboxusercontent.com/u/7379896/rftg/rftg_0.9.5.msi) | [0.9.5-changelog](../blob/master/changelog.md#version-095) | November 25, 2016 <br /> **This is the recommended version.**  |
+Go to the [releases](../releases) page to find the most recent downloads.
 
 ### Instructions
 
