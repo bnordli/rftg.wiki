@@ -16,10 +16,8 @@ See [[Compiling on Linux]].
 1. The program will be added both to the start menu and the desktop
 
 ## 0.9.4 downloads
-| Version | Source code | Windows binary | Changelog | Released |
-| --- | --- | --- | --- | --- |
-| [0.9.4q](../tree/0.9.4q) | [0.9.4q.zip](../archive/0.9.4q.zip) | [rftg-0.9.4q.zip] (https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4q.zip) | [0.9.4q-changelog](../blob/master/changelog.md#094q) | December 30, 2015, updated December 31, 2015 |
-| [0.9.4p](../tree/0.9.4p) | [0.9.4p.zip](../archive/0.9.4p.zip) | [rftg-0.9.4p.zip](https://dl.dropboxusercontent.com/u/7379896/rftg/rftg-0.9.4p.zip) | [0.9.4p-changelog](../blob/master/changelog.md#094p) | August 25, 2015 |
+
+Go to the [releases](../releases) page to find the downloads for 0.9.4.
 
 ### Instructions
 
