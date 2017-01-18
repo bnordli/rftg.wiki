@@ -15,6 +15,10 @@ See [[Compiling on Linux]].
 1. Download and run the installer
 1. The program will be added both to the start menu and the desktop
 
+#### Windows standalone
+1. Download the zip file and extract the contents to any folder
+1. Run the executable `rftg.exe` from within this folder
+
 ## 0.9.4 downloads
 
 Go to the [releases](../releases) page to find the downloads for 0.9.4.
