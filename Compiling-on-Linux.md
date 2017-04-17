@@ -1,13 +1,13 @@
 ## Setup
 
 1. Download the source code or clone the git repository to a folder on your computer.
-1. Install prerequisites, for example using `apt-get`
+2. Install prerequisites, for example using `apt-get`
   * `sudo apt-get install gtk+2.0`.
   * `sudo apt-get install libmysqlclient-dev` (only required if building the server).
-1. Navigate to the `src` folder.
-1. Setup dependencies: `./configure`.
+3. Navigate to the `src` folder.
+4. Setup dependencies: `./configure`.
   * Add `--enable-server` if building the server.
-1. (If you have problems building, `autoreconf --force --install`.)
+5. (If you have problems building, `autoreconf --force --install`.)
 
 ## Building
 
