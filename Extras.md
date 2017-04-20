@@ -6,5 +6,5 @@ You might want to build and run your own server. This is required if you want to
 
 ## XSLT style sheets
 
-* [This](../blob/master/xslt/rftg-html.xsl) is a sample XSLT style sheet which transforms an exported [XML](https://dl.dropboxusercontent.com/u/7379896/rftg/pbf13.xml) game to [HTML](https://dl.dropboxusercontent.com/u/7379896/rftg/pbf13a.xml) (with card images).
-* And [this](../blob/master/xslt/rftg-bgg.xsl) is a sample XSLT style sheet which transforms games to [BGG format](https://dl.dropboxusercontent.com/u/7379896/rftg/pbf13b.xml).
+* [This](../blob/master/xslt/rftg-html.xsl) is a sample XSLT style sheet which transforms an exported [XML](http://www.rftg.no/pbf/pbf13.xml) game to [HTML](http://www.rftg.no/pbf/pbf13a.xml) (with card images).
+* And [this](../blob/master/xslt/rftg-bgg.xsl) is a sample XSLT style sheet which transforms games to [BGG format](http://www.rftg.no/pbf/pbf13b.xml).
