@@ -1,6 +1,6 @@
 ## Setup
 
-1. Download the source code or clone the git repository to a folder on your computer.
+1. Download the source code or clone the git repository to a folder on your computer (`git clone git@github.com:bnordli/rftg.git`).
 2. Install prerequisites, for example using `apt-get`
   * `sudo apt-get install gtk+2.0`.
   * `sudo apt-get install libmysqlclient-dev` (only required if building the server).
